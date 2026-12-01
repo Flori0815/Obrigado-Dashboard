@@ -35,7 +35,7 @@
 <body>
 <h1>⛵ Obrigado</h1>
 <p class="subtitle">Wartungs- &amp; Reparaturstatus (automatisch generiert)</p>
-<p class="updated">Zuletzt aktualisiert: 15.11.2026 17:02 UTC</p>
+<p class="updated">Zuletzt aktualisiert: 01.12.2026 23:20 UTC</p>
 <nav>
   <a href="#reparaturen">Offene Reparaturen</a>
   <a href="#wartungsplan">Wartungsplan</a>
@@ -46,7 +46,259 @@
 
 <section id="reparaturen">
 <h2>Offene Reparaturen &amp; To-Dos</h2>
-<p class="empty">Keine offenen Reparaturen 🎉</p>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span><a href="https://github.com/Flori0815/Obrigado/issues/704">#704 Winschenwartung fällig (Lewmar 44 + 30)</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-18</p>
+  <p><strong>Letzte dokumentierte Winschenwartung:</strong> Saison 23/24 (kein genaues Kalenderdatum im Logbuch, nur die Saison) - siehe historische Issues <a href="../../issues/587">#587</a> und <a href="../../issues/590">#590</a>. Davor nur einmal Fetten in Saison 20/21 (01.05.2021, <a href="../../issues/589">#589</a>).</p>
+<p>Seit Saison 23/24 (also seit ca. 2-3 Jahren) keine dokumentierte Wartung mehr - damit fällig.</p>
+<p><strong>Betrifft:</strong> Lewmar-Winschen Größe 44 und 30 (30 = Modell "Ocean 30ST") sowie die elektrische Ankerwinde (wird laut Logbuch zusammen mit den Winschen gefettet).</p>
+<p><strong>Durchführung:</strong> Windendeckel abnehmen, Klinken/Federn prüfen (ggf. Klinken besorgen), reinigen, mit seewasserbeständigem Fett neu fetten. Handbücher liegen vor: <code>manuals/Electric Winch Manual - Lewmar.pdf</code>, <code>manuals/Ocean 30ST Winch.pdf</code>, <code>manuals/EVO® Installation guide.pdf</code>.</p>
+<p><strong>Offene Klärung aus dem Logbuch:</strong> Gibt es ein Ersatzteil für die Ankerwinde, das auch Leinenvorlauf kann? Aktuell nur für Kette geeignet, nicht für Leine.</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span><a href="https://github.com/Flori0815/Obrigado/issues/703">#703 Getriebeöl-Spezifikation klären: Logbuch (GL4 80W) vs. Yanmar-/Clymer-Handbuch (SAE 10W-30, API CC)</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-16</p>
+  <p><strong>Widerspruch gefunden beim Abgleich der neu hochgeladenen Yanmar-Handbücher gegen das Logbuch des Vorbesitzers:</strong></p>
+<ul>
+<li><strong>Logbuch (gelebte Praxis, über 9 Jahre):</strong> Liqui Moly <strong>GL4 SAE 80W</strong>, 0,3 l, mit der expliziten Notiz "nicht Motoröl nehmen".</li>
+<li><strong>Yanmar-Betriebshandbuch</strong> (<code>manuals/User Manual Yanmar GM Engines.pdf</code>, S. 21, "Selection of Oil for Marine Gear"): <strong>SAE Viscosity 30</strong> (einbereichig, kein GL4/Getriebeöl erwähnt).</li>
+<li><strong>Clymer-Werkstatthandbuch</strong> (<code>manuals/YanmarGM&amp;HMWorkshopManual_Part1_compact.pdf</code>, S. 60, explizit für KM2P/KM3P): <em>"The recommended transmission oil is an <strong>engine oil</strong> that meets <strong>API classification CC</strong>. The recommended viscosity is <strong>SAE 10W-30</strong>."</em></li>
+<li>Füllmenge laut Handbuch für <strong>KM3P</strong> (das in dieser Obrigado verbaute Getriebe, bestätigt S. 15/22): <strong>0,35 l</strong> - nah an den bisher verwendeten 0,3 l.</li>
+</ul>
+<p><strong>Also:</strong> Zwei unabhängige Herstellerquellen sagen übereinstimmend, dass das KM3P-Getriebe motorölartiges Schmiermittel (SAE 30 oder 10W-30, API CC) will - kein GL4-Getriebeöl, wie es der Vorbesitzer all die Jahre verwendet hat.</p>
+<p><strong>Zu entscheiden, bevor der nächste Getriebeölwechsel ansteht:</strong>
+1. Beim nächsten Wechsel auf Handbuch-Spezifikation (Motoröl SAE 30 oder 10W-30, API CC) umstellen, oder
+2. Bei der bisherigen Praxis (GL4 80W) bleiben, da sie offenbar 9+ Jahre beschwerdefrei funktioniert hat, oder
+3. Rücksprache mit einem Yanmar-Fachbetrieb/-Händler, ob es für diese spezifische KM3P-Variante eine bekannte Abweichung/Freigabe für GL4 gibt.</p>
+<p>Betrifft auch die Einkaufsliste: <a href="../../blob/main/wartung/einkaufsliste-motor.md"><code>wartung/einkaufsliste-motor.md</code></a>.</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <a href="https://github.com/Flori0815/Obrigado/issues/702">#702 Matratzen Bezüge Waschen</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p>Grundreinigung der Matratzenschoner </p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">reparatur</span> <span class="badge">saison-26-27</span><a href="https://github.com/Flori0815/Obrigado/issues/701">#701 Wellenlager-Austausch deckt Fluchtungsproblem am Lagerbock auf</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Ausgangspunkt:</strong> Schraube/Welle am 29.10.2026 demontiert, um das Wellenlager (Stevenrohrlager) zu wechseln.</p>
+<p><strong>Befund:</strong> Es gab sehr viel Lagerspiel. Ursache: Es war ein Lager mit zölligem Außendurchmesser (44,45 mm) statt korrekt metrisch (45 mm) bei 30er Welle verbaut.</p>
+<p><strong>Neues Lager:</strong> Am 08.11.2026 eingebaut (richtig: metrisch 45 mm AD).</p>
+<p><strong>Neues Problem beim Einbau festgestellt:</strong> Mit dem neuen, korrekten Lager zeigt sich, dass die Flucht des Lagerbocks nicht mehr stimmt - vermutlich Folge einer alten Reparatur (z. B. nach einer Grundberührung o. Ä.).</p>
+<p><strong>Nächster Schritt:</strong> Ein Bootsbauer begutachtet und repariert das am 19.11.2026 (Donnerstag). Zeitplan für die Instandsetzung wird danach festgelegt.</p>
+<p><strong>Status:</strong> Offen - größerer Task, wartet auf Begutachtung/Reparatur durch den Bootsbauer.</p>
+<p><img alt="Blick in die Backskiste auf Stevenrohr/Welle" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-wellenlager-austausch/01-stopfbuchse-alt.jpg?raw=true" />
+<img alt="Neues Lager eingebaut" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-wellenlager-austausch/02-neues-lager-eingebaut.jpg?raw=true" />
+<img alt="Lagerbock von außen, alte Reparaturstelle sichtbar" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-wellenlager-austausch/03-lagerbock-aussen.jpg?raw=true" /></p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-bootsbock-klar-fuer-sommersaison</span><a href="https://github.com/Flori0815/Obrigado/issues/699">#699 Bootsbock klar für Sommersaison</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Dauer:</strong> 60 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 110 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-sprayhood-montieren</span><a href="https://github.com/Flori0815/Obrigado/issues/698">#698 Sprayhood montieren</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Voraussetzung:</strong> Boot im Wasser am Liegeplatz
+<strong>Dauer:</strong> 30 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 108 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-gasflaschen-einbauen-anschliessen-und-pr</span><a href="https://github.com/Flori0815/Obrigado/issues/697">#697 Gasflaschen einbauen, anschließen und prüfen</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Voraussetzung:</strong> Boot im Wasser
+<strong>Dauer:</strong> 30 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 106 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-segel-anschlagen</span><a href="https://github.com/Flori0815/Obrigado/issues/696">#696 Segel anschlagen</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Voraussetzung:</strong> Boot im Wasser
+<strong>Dauer:</strong> 180 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 105 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-boot-komplett-einraeumen-polster</span><a href="https://github.com/Flori0815/Obrigado/issues/695">#695 Boot komplett einräumen, Polster</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Voraussetzung:</strong> Boot im Wasser am Liegeplatz
+<strong>Dauer:</strong> 120 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 104 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-boot-komplett-aufraeumen-und-reinigen</span><a href="https://github.com/Flori0815/Obrigado/issues/694">#694 Boot komplett aufräumen und reinigen</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Voraussetzung:</strong> Boot im Wasser
+<strong>Dauer:</strong> 120 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 103 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-alle-wassersysteme-desinfizieren-teil-2</span><a href="https://github.com/Flori0815/Obrigado/issues/693">#693 Alle Wassersysteme desinfizieren, Teil 2</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Dauer:</strong> 20 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 102 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-alle-wassersysteme-desinfizieren-teil-1</span><a href="https://github.com/Flori0815/Obrigado/issues/692">#692 Alle Wassersysteme desinfizieren, Teil 1</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Voraussetzung:</strong> Boot im Wasser
+<strong>Dauer:</strong> 20 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 101 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-trinkwasser</span><a href="https://github.com/Flori0815/Obrigado/issues/691">#691 Trinkwasser</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot im Wasser (Saisonstart)
+<strong>Voraussetzung:</strong> Boot wieder im Wasser am Liegeplatz
+<strong>Dauer:</strong> 30 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 100 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-oelfilter-wechseln</span><a href="https://github.com/Flori0815/Obrigado/issues/690">#690 Ölfilter wechseln</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr
+<strong>Voraussetzung:</strong> Bestand: 1. Motor warmgelaufen, Boot wieder im Wasser
+<strong>Dauer:</strong> 30 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 94 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-motoroel-wechseln</span><a href="https://github.com/Flori0815/Obrigado/issues/689">#689 Motoröl wechseln</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr
+<strong>Voraussetzung:</strong> Bestand: 0l. Motor warmgelaufen, Boot wieder im Wasser
+<strong>Dauer:</strong> 60 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 93 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-getriebeoel-wechseln</span><a href="https://github.com/Flori0815/Obrigado/issues/688">#688 Getriebeöl wechseln</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr
+<strong>Voraussetzung:</strong> Bestand: 0,6l. Motor warmgelaufen, Boot wieder im Wasser. Ölpeilstab schwer erreichbar, hat nur eine Markierung. Wenn Öl gut sichtbar ist (fast unmöglich), dann gut. Mit der Spritze eingefüllt über den kleinen Schlauch
+<strong>Dauer:</strong> 60 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 92 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-diesel-hauptfilter-der-kleine-am-motor-t</span><a href="https://github.com/Flori0815/Obrigado/issues/686">#686 Diesel: Hauptfilter (der kleine am Motor) tauschen oder reinigen</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr
+<strong>Voraussetzung:</strong> Teile-Nummern etwas unklar: Bestand: 1 Firma GFT, GFE 1388; OEM No CH15553, Mann&amp;Hummel P43/1; Fleetguard FF5260</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 86 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-vorfilter</span><a href="https://github.com/Flori0815/Obrigado/issues/685">#685 Vorfilter</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr
+<strong>Voraussetzung:</strong> Teile-Nummern etwas unklar: Bestand: 1 Delphi HDF 7111-296 QTY1; Purflex CS 157A</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 85 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-motor-start</span><a href="https://github.com/Flori0815/Obrigado/issues/684">#684 Motor Start</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr
+<strong>Voraussetzung:</strong> Boot im Wasser
+<strong>Dauer:</strong> 60 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 84 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-tanken</span><a href="https://github.com/Flori0815/Obrigado/issues/683">#683 Tanken</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr
+<strong>Detail:</strong> Tanken an Land, 40l mit Zusatzmittel gegen Dieselpest, oder ultimate von Aral (seit 21 nur noch). 2026 HVO100
+<strong>Dauer:</strong> 15 Min.
+<strong>Voraussetzung:</strong> bei normalem Diesel: 1/2 Messbecher pro 10 l Diesel</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 83 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-zaehlerstand-am-steg</span><a href="https://github.com/Flori0815/Obrigado/issues/682">#682 Zählerstand am Steg</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot seeklar machen</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 81 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-boot-ins-wasser-setzen</span><a href="https://github.com/Flori0815/Obrigado/issues/681">#681 Boot ins Wasser setzen</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot seeklar machen
+<strong>Detail:</strong> Gestell mit dem Boot, Leinen an Bord
+<strong>Dauer:</strong> 60 Min.
+<strong>Voraussetzung:</strong> über 10°C, Vorleinen am Steg festmachen. Seeventil Seewasser öffnen, Wasserstand Seewasserfilter prüfen, Wellendurchtritt entlüften. Öl- und Frischwasserstand kontrollieren.
+<strong>Teile:</strong> Akkus voll geladen, Diesel im Tank, Wellendurchtritt entlüftet</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 80 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-opferanoden</span><a href="https://github.com/Flori0815/Obrigado/issues/680">#680 Opferanoden</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot seeklar machen
+<strong>Dauer:</strong> 60 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 74 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-borddurchlaesse-und-seeventile-tauschen</span><a href="https://github.com/Flori0815/Obrigado/issues/678">#678 Borddurchlässe und Seeventile tauschen/kontrollieren</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot seeklar machen
+<strong>Detail:</strong> Boot an Land, vor dem Erneuern vom Antifouling. Seeventile ggf. ausbauen, indem der Kopf vom Borddurchlass von außen mit Schrubbscheibe weggeflext wird (darf nicht heiß werden). Späne sauber abwischen wegen anhaftendem blauen Korrosionsprodukt. Ggf. Einbau: Innenanschlüsse komplett vorbereiten und weitestgehend verschrauben mit Teflonband (Tülle, Bögen, Ventil, etc.). Borddurchlass mit Teflonband einwickeln, durchstecken und Scheibe und Überwurfmutter innen mit viel Spiel auflegen. Borddurchlass in die Innenanschlüsse (fertig montiert) sorgfältig eindrehen. Borddurchlass nach außen schieben, Sikaflex auftragen außen am Borddurchlass auftragen. Überwurfmutter vom Borddurchlass festziehen ohne dabei den Borddurchlass zu drehen
+<strong>Dauer:</strong> 10 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 59 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-planen-abnehmen-dachstuhl-demontieren</span><a href="https://github.com/Flori0815/Obrigado/issues/677">#677 Planen abnehmen, Dachstuhl demontieren</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot seeklar machen
+<strong>Detail:</strong> Planen abnehmen, sauber machen, trocknen, zusammenlegen, lagern. Untergestell demontieren, lagern
+<strong>Dauer:</strong> 90 Min.
+<strong>Voraussetzung:</strong> Anhänger mitnehmen
+<strong>Teile:</strong> Planen und Gestell einlagern, Auto mit Anhänger</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 58 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">wartung</span><a href="https://github.com/Flori0815/Obrigado/issues/3">#3 Rettungsinsel anschaffen?</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p>Es ist keine Rettungsinsel an Bord (weder im Inserat erwähnt noch bei Besichtigung/Gutachten vorgefunden).</p>
+<p>Zu entscheiden: Anschaffung (neu oder gebraucht + Service), oder bewusst verzichten je nach geplantem Revier/Fahrtgebiet.</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">reparatur</span><a href="https://github.com/Flori0815/Obrigado/issues/2">#2 Heizung (Eberspächer D3LC) defekt - reparieren oder ersetzen</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p>Laut Funktionskontrolle vom 30.10.2026: Heizung ist defekt und wurde stillgelegt.</p>
+<p>Zu entscheiden: Reparatur (Fehlersuche/Ersatzteile) oder Komplettaustausch.</p>
+<p>Details: siehe <code>wiki/stammdaten.md</code>.</p>
+</div>
+<div class="issue">
+  <h3><span class="badge open">offen</span> <span class="badge">reparatur</span><a href="https://github.com/Flori0815/Obrigado/issues/1">#1 Kielnaht erneuern</a></h3>
+  <p style="font-size:0.85em;color:#888">Angelegt am: 2026-11-15</p>
+  <p>Laut Sachverständigengutachten (Jade Yachting, 29.09.2026): Lufteinschlüsse in der Kielnaht, darunter Rostverfärbung am Kielflansch sichtbar - Dichtheit fraglich.</p>
+<p><strong>Empfehlung:</strong> Alte Fuge entfernen, Kielflansch entrosten, Naht neu abdichten. Lässt sich durchführen, während das Boot an Land steht.</p>
+<p><strong>Kostenschätzung:</strong> ca. 800-1.000 € inkl. MwSt., zzgl. ggf. Krankosten.</p>
+<p><strong>Dringlichkeit:</strong> mittel.</p>
+<p>Details: siehe <code>wiki/gutachten-zusammenfassung.md</code>.</p>
+</div>
 </section>
 
 <section id="wartungsplan">
@@ -82,7 +334,7 @@ mit Alternativ-Artikelnummern: <a href="teile.md"><code>teile.md</code></a>.</p>
 </tr>
 <tr>
 <td>Zink-/Opferanoden</td>
-<td>jährlich</td>
+<td>jährlich (Yanmar: alle 600 Bh prüfen/tauschen)</td>
 <td>laut Verkäufer jährlich</td>
 <td>2027</td>
 <td>"Opferanoden nach Muster" (Welle/Schraube), 50 € - s. <code>teile.md</code></td>
@@ -90,27 +342,27 @@ mit Alternativ-Artikelnummern: <a href="teile.md"><code>teile.md</code></a>.</p>
 </tr>
 <tr>
 <td>Motoröl + Ölfilter</td>
-<td>jährlich</td>
+<td>jährlich (Yanmar: alle 300 Bh)</td>
 <td>laut Verkäufer jährlich</td>
 <td>2027</td>
 <td>Ölfilter Art.-Nr. 119305-35170 (alt.: Hengst H13W01 / Mann W811/81) - s. <code>teile.md</code></td>
-<td></td>
+<td>Liqui Moly Marine 4T 15W-40 (API CD), lt. Yanmar-Betriebshandbuch S. 21/22: Füllmenge <strong>2,6 l komplett / 1,6 l bei Ölwechsel ohne Ölwanne öffnen</strong>; <strong>nicht überfüllen</strong></td>
 </tr>
 <tr>
 <td>Getriebeöl</td>
 <td>jährlich</td>
 <td>laut Verkäufer jährlich</td>
 <td>2027</td>
-<td><em>noch zu ergänzen</em></td>
-<td></td>
+<td>s. <code>teile.md</code> (bisher: Liqui Moly GL4 SAE 80W, 0,3 l)</td>
+<td>⚠️ <strong>Widerspruch zum Handbuch, siehe Issue</strong> - Yanmar-Betriebshandbuch (S. 21) und Clymer-Werkstatthandbuch (S. 60, für KM2P/KM3P) verlangen für das verbaute KM3P-Getriebe <strong>Motoröl SAE 30 bzw. SAE 10W-30 (API CC)</strong>, kein GL4-Getriebeöl. Füllmenge lt. Handbuch KM3P: 0,35 l (nah an den bisher verwendeten 0,3 l)</td>
 </tr>
 <tr>
 <td>Kraftstofffilter (Vor-/Hauptfilter)</td>
-<td>jährlich</td>
+<td>jährlich (Yanmar: alle 300 Bh, Vorfilter alle 50 Bh entwässern)</td>
 <td>laut Verkäufer regelmäßig</td>
 <td>-</td>
 <td>Hauptfilter Art.-Nr. 104500-55710; Vorfilter Delphi HDF 7111-296 - s. <code>teile.md</code></td>
-<td></td>
+<td>Teilenummern nicht im Yanmar-/Clymer-Handbuch verifizierbar (keine OEM-Nummern dort abgedruckt) - Nummern stammen aus Logbuch/Teile-Katalog</td>
 </tr>
 <tr>
 <td>Keilriemen</td>
@@ -118,15 +370,15 @@ mit Alternativ-Artikelnummern: <a href="teile.md"><code>teile.md</code></a>.</p>
 <td>laut Verkäufer regelmäßig</td>
 <td>-</td>
 <td>Wasserpumpe Art.-Nr. 104511-78780; Lichtmaschine Art.-Nr. 25132-003700 - s. <code>teile.md</code></td>
-<td></td>
+<td>Soll-Durchhang lt. Clymer-Handbuch (S. 49): Lichtmaschinenriemen 10 mm, Seewasserpumpenriemen 6 mm bei mäßigem Fingerdruck</td>
 </tr>
 <tr>
 <td>Impeller</td>
-<td>1-2 Jahre</td>
+<td>1-2 Jahre (Yanmar: alle 1.000 Bh)</td>
 <td>laut Verkäufer regelmäßig</td>
 <td>-</td>
 <td>Art.-Nr. ip500129 (Lindemann Katalog S. 336) - s. <code>teile.md</code></td>
-<td>Ersatz-Impeller an Bord haben</td>
+<td>Ersatz-Impeller an Bord haben; Teilenummer ebenfalls nicht im Handbuch verifizierbar</td>
 </tr>
 <tr>
 <td>Borddurchlässe/Seeventile</td>
@@ -208,10 +460,29 @@ mit Alternativ-Artikelnummern: <a href="teile.md"><code>teile.md</code></a>.</p>
 <td>-</td>
 <td>Reparatur oder Ersatz entscheiden - siehe Issue</td>
 </tr>
+<tr>
+<td>Ventilspiel prüfen/einstellen</td>
+<td>laut Yanmar nach Bedarf</td>
+<td>unbekannt</td>
+<td>-</td>
+<td>-</td>
+<td>Soll 0,2 mm (alle 3 Zylinder), lt. Clymer-Werkstatthandbuch Tabelle 5</td>
+</tr>
+<tr>
+<td>Kühlwasser (Süßwasserkreislauf) auffüllen/tauschen</td>
+<td>jährlich</td>
+<td>laut Verkäufer regelmäßig</td>
+<td>2027</td>
+<td>-</td>
+<td>Füllmenge lt. Yanmar-Handbuch S. 24: 3,4 l Hauptkreislauf + 0,8 l Ausgleichsbehälter</td>
+</tr>
 </tbody>
 </table>
-<p><strong>Hinweis:</strong> Alle "noch zu ergänzen"-Felder bitte bei Gelegenheit mit echten
-Bestellnummern/Teilenummern aus Rechnungen oder dem Yanmar-Handbuch befüllen.</p>
+<p><strong>Hinweis zu Teilenummern:</strong> Yanmar-Betriebshandbuch und Clymer-Werkstatthandbuch
+(beide in <code>manuals/</code>) drucken keine OEM-Artikelnummern für Filter/Keilriemen/
+Impeller ab - diese Nummern stammen ausschließlich aus dem Logbuch des
+Vorbesitzers bzw. <code>teile.md</code> und sind damit real erprobt, aber nicht
+herstellerseitig verifizierbar.</p>
 <h2>Label-Schema für Issues</h2>
 <ul>
 <li><code>historie</code> — vergangene, bereits erledigte (oder in der Saison bewusst nicht
@@ -453,11 +724,15 @@ geprüft).</p><hr><h1>Stammdaten</h1>
 </tr>
 <tr>
 <td>Motor</td>
-<td>Yanmar 3GM30F, 27 PS</td>
+<td>Yanmar 3GM30F, 27 PS - vermutlich <strong>japanisch gefertigte Variante</strong> (nicht YEU/Europa-Variante), s. Hinweis unten</td>
 </tr>
 <tr>
 <td>Motornummer</td>
 <td>19387</td>
+</tr>
+<tr>
+<td>Getriebe</td>
+<td>KM3P (laut Yanmar-Betriebshandbuch S. 15/22 - Wellenantrieb-Getriebe für 3GM30F)</td>
 </tr>
 <tr>
 <td>Antrieb</td>
@@ -493,21 +768,175 @@ geprüft).</p><hr><h1>Stammdaten</h1>
 </tr>
 </tbody>
 </table>
+<h2>Motor: Japan- vs. YEU-Variante</h2>
+<p>Yanmar 2GM/3GM-Motoren wurden entweder in Japan komplett gefertigt oder als
+<strong>YEU-Variante</strong> ("Yanmar Europe") mit abweichender Seewasserpumpe
+ausgestattet (6-Loch-Deckel mit O-Ring-Dichtung und Antriebsschraube durch
+die Impeller-Nabe statt der proprietären Yanmar-Pumpe). Die Handbücher in
+<code>manuals/</code> (Betriebshandbuch + Clymer-Werkstatthandbuch) decken beide
+Varianten nicht unterscheidbar ab und drucken keine OEM-Teilenummern ab,
+daher war dies allein daraus nicht zu klären.</p>
+<p><strong>Befund (ziemlich sicher, aus Ersatzteilhistorie):</strong> Der über Jahre
+verwendete Impeller-Artikel <code>ip500129</code> referenziert die Yanmar-OE-Nummer
+<strong>124223-42092</strong> - laut einem spezialisierten Yanmar-2GM/3GM-Vergleichsleitfaden
+eindeutig die Nummer der <strong>japanisch gefertigten</strong> Variante (Süßwasserkühlung/
+"F"-Modell). Die YEU-Variante würde stattdessen Impeller aus der
+<strong>128990-xxx-Familie</strong> verwenden. Zusätzliches Indiz: YEU-Motoren tragen eine
+Seriennummer mit <strong>"E"-Präfix</strong> (z. B. "E00123") - die notierte Motornummer
+"19387" hat kein E-Präfix.</p>
+<p>→ Motor vermutlich die <strong>japanisch gefertigte (Nicht-YEU) Variante</strong>.
+Eindeutig bestätigen ließe sich das nur über das Typenschild am
+Getriebegehäuse/die seitlich ins Kurbelgehäuse gestempelte Seriennummer, oder
+optisch über die Bauform des Seewasserpumpendeckels (6 sichtbare Schrauben +
+O-Ring = YEU; Flachdichtung im Yanmar-eigenen Design = Japan).</p>
 <h2>Weitere Ausstattung</h2>
 <ul>
 <li>Außendusche an Badeplattform (Attwood)</li>
 <li>Kühlschrank (Coolmatic)</li>
 <li>Heizung Eberspächer D3LC — <strong>Stand 30.10.2026: defekt, stillgelegt</strong></li>
-<li>3-Flammen-Gasherd mit Backofen</li>
+<li>3-Flammen-Gasherd mit Backofen (Marke unbekannt)</li>
 <li>Bugstrahlruder (Vetus)</li>
-<li>Elektrische Ankerwinde</li>
-<li>2 elektrisch betriebene Winschen</li>
-<li>Solaranlage (Victron Argofet, Solarpanel, MPP-Regler, Batteriemonitor)</li>
-<li>Navigation/Elektronik: Handfunkgerät Cobra Marine, Funkgerät Raymarine, AIS,
-  Kartenplotter Axiom, Tridata-Geber, Yachtrouter</li>
-<li>Batterien: Starterbatterie, Bugstrahlbatterie — Stand Übernahme noch keine
-  LiFePO4-Zellen, Kapazität nicht gemessen</li>
+<li>Elektrische Ankerwinde (Marke unbekannt)</li>
+<li>2 elektrisch betriebene Winschen: Lewmar, Größe 44 und 30 (30 = Modell "Ocean 30ST")</li>
+<li>3-Blatt-Drehflügelpropeller von <strong>Prowell</strong> (s. auch Issue #700)</li>
+<li>Wassergeschmierte Wellenabdichtung (2026, Marke/Typ unbekannt)</li>
+<li>LED-Dreifarbenlaterne mit Ankerlicht von <strong>Aquasignal</strong> (2026)</li>
+<li>Mechanischer Landstromzähler (2026)</li>
 </ul>
+<h2>Navigation &amp; Elektronik</h2>
+<p>Laut Inserat (Stand Verkauf 2026, inkl. Austauschjahr soweit angegeben):</p>
+<table>
+<thead>
+<tr>
+<th>Gerät</th>
+<th>Marke/Modell</th>
+<th>Jahr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Handfunkgerät (Handheld-VHF)</td>
+<td>Cobra Marine</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Festes Funkgerät (VHF)</td>
+<td>Raymarine</td>
+<td>2018</td>
+</tr>
+<tr>
+<td>Windmessgerät</td>
+<td>Raymarine ST60+</td>
+<td>-</td>
+</tr>
+<tr>
+<td>AIS (aktiv, Class B)</td>
+<td><strong>Amec Camino-108</strong></td>
+<td>2018</td>
+</tr>
+<tr>
+<td>Antennensplitter</td>
+<td>Amec Cubo-162</td>
+<td>2018</td>
+</tr>
+<tr>
+<td>Kartenplotter</td>
+<td>Raymarine Axiom 9''</td>
+<td>2020</td>
+</tr>
+<tr>
+<td>Autopilot (Radsteuerung)</td>
+<td><strong>Raymarine SmartPilot 6002</strong></td>
+<td>-</td>
+</tr>
+<tr>
+<td>Netzwerk</td>
+<td>SeaTalk, punktuell auf SeaTalk NG erweitert</td>
+<td>2020</td>
+</tr>
+<tr>
+<td>Logge/Echolot</td>
+<td>Raymarine ST60+ Tridata (Geber 2024 getauscht)</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Yachtrouter (NMEA/WLAN-Gateway)</td>
+<td><strong>Locomarine</strong></td>
+<td>2024</td>
+</tr>
+</tbody>
+</table>
+<p>⚠️ <strong>Korrektur:</strong> Das AIS-Gerät ist laut Inserat ein <strong>Amec Camino-108</strong>, nicht
+wie zunächst angenommen ein Raymarine AIS650 (diese Bezeichnung stammt aus
+einem älteren Logbuch-Eintrag "Aktives AIS installieren... Raymarine AIS 650"
+- vermutlich wurde das AIS zwischenzeitlich getauscht, oder der Logbuch-Eintrag
+bezog sich auf eine ursprüngliche Planung, die später anders umgesetzt wurde).
+Für Handbuch-Suche gilt die Inserat-Angabe (näher am Verkaufszeitpunkt) als
+maßgeblich.</p>
+<h2>Bordelektrik</h2>
+<table>
+<thead>
+<tr>
+<th>Komponente</th>
+<th>Marke/Modell</th>
+<th>Jahr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Starterbatterie</td>
+<td>78 Ah, Marke unbekannt</td>
+<td>2017</td>
+</tr>
+<tr>
+<td>Verbraucherbatterie</td>
+<td>Marke/Kapazität unbekannt</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Bugstrahlbatterie</td>
+<td>2× 78 Ah, Marke unbekannt</td>
+<td>2018</td>
+</tr>
+<tr>
+<td>Batterie-Trenner (Ladungsverteilung, 3 Bänke)</td>
+<td>2× <strong>Victron Argofet 100-3</strong></td>
+<td>2022</td>
+</tr>
+<tr>
+<td>Solarpanel</td>
+<td><strong>GreenAkku</strong>, 50 Wp</td>
+<td>2022</td>
+</tr>
+<tr>
+<td>Solarladeregler</td>
+<td><strong>Votronic MPP 165</strong></td>
+<td>2022</td>
+</tr>
+<tr>
+<td>Solar-Anzeige</td>
+<td>Votronic LCD Solarcomputer S</td>
+<td>2022</td>
+</tr>
+<tr>
+<td>Batteriemonitor</td>
+<td><strong>Philippi BLS</strong></td>
+<td>2022</td>
+</tr>
+<tr>
+<td>USB-Lader</td>
+<td>USB-C 100 W + USB-A, Marke unbekannt</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<p>⚠️ <strong>Korrektur:</strong> Solarladeregler und Batteriemonitor sind <strong>nicht</strong> von
+Victron (wie zunächst angenommen) - nur die beiden Argofet-Trenner sind
+Victron. Solarregler/-anzeige sind <strong>Votronic</strong>, der Batteriemonitor ist
+<strong>Philippi</strong>. Noch keine LiFePO4-Zellen verbaut, Kapazität nicht gemessen
+(Stand Übernahme).</p>
+<p>Quelle für beide Korrekturen: Original-Inserat (<code>kauf-historie/inserat-kleinanzeigen.pdf</code>),
+Abschnitt "Navigation und Elektronik" / "Bordelektrik".</p>
 <h2>Segel &amp; Rigg</h2>
 <ul>
 <li>Segelgarnitur: Rollreffgenua, Großsegel, Code 0</li>
@@ -530,24 +959,114 @@ geprüft).</p><hr><h1>Stammdaten</h1>
 <section id="manuals">
 <h2>Handbücher</h2>
 <h1>Handbücher &amp; Anleitungen</h1>
-<p>Hier PDFs/Scans von Handbüchern ablegen. Noch zu besorgen/hochladen:</p>
+<p>Hier PDFs/Scans von Handbüchern ablegen. Vollständige Geräteliste basiert auf
+dem Original-Inserat (<code>kauf-historie/inserat-kleinanzeigen.pdf</code>, Abschnitte
+"Weitere Ausstattung", "Navigation und Elektronik", "Bordelektrik", "Technik")
+- das ist die detaillierteste verfügbare Quelle.</p>
+<h2>Bereits vorhanden</h2>
 <ul>
-<li>[ ] Yanmar 3GM30F - Betriebsanleitung</li>
+<li>[x] Yanmar 3GM30F - Betriebsanleitung (<code>User Manual Yanmar GM Engines.pdf</code>)</li>
+<li>[x] Yanmar GM/HM-Reihe - Werkstatthandbuch (<code>YanmarGM&amp;HMWorkshopManual_Part1_compact.pdf</code>, <code>..._Part2_compact.pdf</code>)</li>
+<li>[x] Dehler 37 CR - Eignerhandbuch, niederländisch (<code>handboek dehler 37cr.pdf</code>)</li>
+<li>[x] Dehler 37 Cruising - Verkaufsbroschüre (<code>Dehler 37 C brochure D.pdf</code>, keine technischen Details)</li>
+<li>[x] Dehler 37 CWS - Testbericht (<code>Dehler 37 CWS Test.pdf</code>)</li>
+<li>[x] Diesel-Vorfilter (CAV/Delphi) - Aufbau &amp; Entlüftung (<code>CAV-Diesel-Fuel-Filter.pdf</code>, <code>20101109_c777_brandstofsysteem.pdf</code>)</li>
+<li>[x] Dieselpest - Hintergrundwissen (<code>dieselbug.pdf</code>)</li>
+<li>[x] NMEA 0183 - Protokoll-Infoblatt (generisch, nicht gerätespezifisch)</li>
+<li>[x] Lewmar - Winschen-Handbücher (<code>Electric Winch Manual - Lewmar.pdf</code> generisch für
+  alle Größen inkl. 30ST/44; <code>Ocean 30ST Winch.pdf</code> passend zur verbauten Größe 30;
+  <code>EVO® Installation guide.pdf</code> - weitere Lewmar-Selftailing-Winschenserie, deckt
+  Größen 15ST-70ST ab, Modell "EVO" ist eine Lewmar-Produktlinie, keine separate Marke)</li>
+</ul>
+<h2>Noch zu besorgen/hochladen</h2>
+<h3>Navigation &amp; Elektronik</h3>
+<ul>
+<li>[ ] Raymarine Axiom 9'' - Kartenplotter-Handbuch</li>
+<li>[ ] Raymarine SmartPilot 6002 - Autopilot-Handbuch (Radsteuerung)</li>
+<li>[ ] Raymarine ST60+ - Handbuch (Windmessgerät)</li>
+<li>[ ] Raymarine ST60+ Tridata - Handbuch (Logge/Echolot)</li>
+<li>[ ] Amec Camino-108 - Handbuch (aktives AIS, Class B)</li>
+<li>[ ] Amec Cubo-162 - Handbuch (Antennensplitter)</li>
+<li>[ ] Locomarine Yachtrouter - Handbuch (NMEA/WLAN-Gateway)</li>
+<li>[ ] Cobra Marine - Handbuch (Handfunkgerät, genaues Modell noch zu klären)</li>
+</ul>
+<h3>Rigg &amp; Segel</h3>
+<ul>
+<li>[ ] Facnor FD - Handbuch (Rollreffanlage Genua, 2020)</li>
+<li>[ ] Facnor FX - Handbuch (Furler Code 0, 2023)</li>
+</ul>
+<h3>Bordelektrik</h3>
+<ul>
+<li>[ ] Victron Argofet 100-3 - Handbuch (2× verbaut, Batterie-Trenner für 3 Bänke)</li>
+<li>[ ] Votronic MPP 165 - Handbuch (Solarladeregler)</li>
+<li>[ ] Votronic LCD Solarcomputer S - Handbuch (Solar-Anzeige)</li>
+<li>[ ] Philippi BLS - Handbuch (Batteriemonitor)</li>
+<li>[ ] GreenAkku Solarpanel 50 Wp - Datenblatt</li>
+</ul>
+<h3>Sonstige Ausstattung</h3>
+<ul>
 <li>[ ] Eberspächer D3LC - Handbuch (Heizung, aktuell defekt)</li>
-<li>[ ] Raymarine Axiom Kartenplotter - Handbuch</li>
-<li>[ ] Raymarine AIS - Handbuch</li>
-<li>[ ] Facnor FD Rollreffanlage - Handbuch</li>
-<li>[ ] Facnor FX Furler (Code 0) - Handbuch</li>
-<li>[ ] Victron Argofet / MPP-Regler / Batteriemonitor - Handbücher</li>
-<li>[ ] Coolmatic Kühlschrank - Handbuch</li>
-<li>[ ] Vetus Bugstrahlruder - Handbuch</li>
-<li>[ ] Allgemeines Boots-Handbuch (Eignerhandbuch Dehler 37.5 Cr), falls vorhanden</li>
+<li>[ ] Coolmatic - Handbuch (Kühlschrank, genaues Modell noch zu klären)</li>
+<li>[ ] Vetus - Handbuch (Bugstrahlruder, genaues Modell noch zu klären)</li>
+<li>[ ] Attwood - Handbuch (Außendusche Badeplattform)</li>
+<li>[ ] Aquasignal - Handbuch (LED-Dreifarbenlaterne mit Ankerlicht, 2026)</li>
+</ul>
+<h2>Equipment ohne bekannte Marke (auch nach Inserat nicht identifizierbar)</h2>
+<p>Diese Punkte sind laut Inserat an Bord vorhanden, aber ohne Marke/Modell
+genannt - erst identifizieren (z. B. Typenschild fotografieren), dann oben
+in die Liste aufnehmen:</p>
+<ul>
+<li>Gasherd (3-Flammen mit Backofen)</li>
+<li>Elektrische Ankerwinde</li>
+<li>Toiletten-/Fäkalientank-Absaugpumpe (elektrisch)</li>
+<li>Bilgepumpe (neu 2026)</li>
+<li>Wassergeschmierte Wellenabdichtung (neu 2026)</li>
+<li>Seewasserpumpe (erneuert 2022 - evtl. einfach das Yanmar-OEM-Teil, dann
+  bereits durch die Yanmar-Handbücher mit abgedeckt)</li>
+<li>Starterbatterie, Verbraucherbatterie, Bugstrahlbatterie</li>
+<li>Mechanischer Landstromzähler</li>
+<li>USB-C/USB-A-Lader</li>
 </ul>
 </section>
 
 <section id="erledigt">
 <h2>Zuletzt erledigt</h2>
-<p class="empty">Noch nichts abgeschlossen.</p>
+<div class="issue">
+  <h3><span class="badge closed">erledigt</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span><a href="https://github.com/Flori0815/Obrigado/issues/700">#700 Prowell Propeller demontiert, gereinigt und kontrolliert</a></h3>
+  <p style="font-size:0.85em;color:#888">Erledigt am: 2026-11-15</p>
+  <p>Propeller komplett auseinandergenommen, gereinigt und auf Verschleiß kontrolliert.</p>
+<ul>
+<li>Lagerflächen zeigen so gut wie keine Verschleißanzeichen</li>
+<li>Neue Markierungen angebracht, um beim Zusammenbau die richtige Stellung der Flügel (Pitch-Position) wiederherzustellen</li>
+<li>Alles fein geschliffen</li>
+<li>Frisches maritimes Fett aufgefüllt</li>
+</ul>
+<p><strong>Datum:</strong> 15.11.2026
+<strong>Wer:</strong> Florian</p>
+<p><img alt="Propeller montiert, von oben" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-16-prowell-propeller/01-montiert-oben.jpg?raw=true" />
+<img alt="Propeller montiert, schräg mit Blick auf die Nabe" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-16-prowell-propeller/02-nabe-schraeg.jpg?raw=true" />
+<img alt="Nabe Nahaufnahme 1" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-16-prowell-propeller/03-nabe-nah-1.jpg?raw=true" />
+<img alt="Nabe Nahaufnahme 2" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-16-prowell-propeller/04-nabe-nah-2.jpg?raw=true" />
+<img alt="Nabe Nahaufnahme 3" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-16-prowell-propeller/05-nabe-nah-3.jpg?raw=true" />
+<img alt="Zerlegte Einzelteile 1" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-16-prowell-propeller/06-zerlegt-teile-1.jpg?raw=true" />
+<img alt="Zerlegte Einzelteile 2" src="https://github.com/Flori0815/Obrigado/blob/main/wartung/fotos/2026-11-16-prowell-propeller/07-zerlegt-teile-2.jpg?raw=true" /></p>
+</div>
+<div class="issue">
+  <h3><span class="badge closed">erledigt</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-wasserpumpe-motor</span><a href="https://github.com/Flori0815/Obrigado/issues/687">#687 Wasserpumpe Motor</a></h3>
+  <p style="font-size:0.85em;color:#888">Erledigt am: 2026-11-15</p>
+  <p><strong>Bereich:</strong> Frühjahr / Motor und Diesel zum Frühjahr</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 90 im Original-Logbuch)</p>
+</div>
+<div class="issue">
+  <h3><span class="badge closed">erledigt</span> <span class="badge">wartung</span> <span class="badge">saison-26-27</span> <span class="badge">aufgabe-schraube-und-welle-reinigen-montieren-ab</span><a href="https://github.com/Flori0815/Obrigado/issues/679">#679 Schraube und Welle reinigen, montieren, abfetten</a></h3>
+  <p style="font-size:0.85em;color:#888">Erledigt am: 2026-11-17</p>
+  <p><strong>Bereich:</strong> Frühjahr / Boot seeklar machen
+<strong>Voraussetzung:</strong> Anoden müssen auf den ungestrichenen sauberen Teil der Welle/Schraube (Kontakt)
+<strong>Dauer:</strong> 60 Min.</p>
+<p><strong>Status:</strong> Noch nicht erledigt (Frühjahrsarbeiten Saison 26/27, nach Übergabe 01.04.2027)
+<strong>Quelle:</strong> Wiederkehrende Aufgabe, siehe <code>wartung/wiederkehrende-arbeiten.md</code> (Zeile 72 im Original-Logbuch)</p>
+</div>
 </section>
 
 </body>
